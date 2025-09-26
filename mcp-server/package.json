@@ -1,0 +1,16 @@
+{
+  "name": "mcp-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "js-yaml": "^4.1.0",
+    "node-fetch": "^3.3.2",
+    "openai": "^5.23.1",
+    "ws": "^8.18.3",
+    "yamljs": "^0.3.0"
+  }
+}
